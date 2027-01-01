@@ -9,7 +9,7 @@
 
 ## About
 
-I'm an **Software Engineer at Microsoft**, building AI agent platforms. Alongside engineering, I research human-centered AI at Georgia Tech, where I co-developed Explore-FEAI and co-authored a [CHI 2026 paper](https://programs.sigchi.org/chi/2026/program/content/222466) about community workshops using the tool. I hold an M.S. in Electrical and Computer Engineering from Georgia Tech, enjoy snowboarding, and welcome [coffee chats](mailto:dev@iowt-now.com). Find me on [LinkedIn](https://www.linkedin.com/in/zhimingdai/) or visit my [Internet of Weird Things](https://www.iowt-now.com/).
+I'm a **Software Engineer at Microsoft**, building AI agent platforms. Alongside engineering, I research human-centered AI at Georgia Tech, where I co-developed Explore-FEAI and co-authored a [CHI 2026 paper](https://programs.sigchi.org/chi/2026/program/content/222466) about community workshops using the tool. I hold an M.S. in Electrical and Computer Engineering from Georgia Tech, enjoy snowboarding, and welcome [coffee chats](mailto:dev@iowt-now.com). Find me on [LinkedIn](https://www.linkedin.com/in/zhimingdai/) or visit my [Internet of Weird Things](https://www.iowt-now.com/).
 
 
 ## Stats
