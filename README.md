@@ -1,12 +1,18 @@
 # <img src="https://media.giphy.com/media/Cmr1OMJ2FN0B2/giphy.gif" width="50"> Oh hello there~
 
-Welcome! My ![Visitor Count](https://komarev.com/ghpvc/?username=zhiming-dev&style=flat-square) visitor
-
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=true&width=435&lines=I'm+Zhiming+Dai" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=39D553&background=0D1117&center=true&vCenter=true&width=435&lines=Oh+hello+there;I'm+Zhiming+%E2%98%95%EF%B8%8F;Software+Engineer+%40+Microsoft;I+build+instead+of+buy" alt="Typing SVG" />
   </a>
 </p>
+
+<!-- stats:start -->
+<p align="center">
+  <img src="./.github/metrics/icon.svg" width="18" height="18" alt="" />&nbsp;<b>GitHub Metrics</b>&nbsp;&mdash; refreshed by GitHub Actions every 6 hours
+</p>
+
+<img src="./.github/metrics/svg/github-metrics.svg" alt="GitHub metrics for zhiming-dev: activity, followers, languages and details" width="100%" />
+<!-- stats:end -->
 
 ## Meet zhiming-dev
 
@@ -32,8 +38,10 @@ Welcome! My ![Visitor Count](https://komarev.com/ghpvc/?username=zhiming-dev&sty
 | ![Office](https://img.shields.io/badge/-Office-000?&style=for-the-badge&logo=Microsoft%20Office) | ![Postman](https://img.shields.io/badge/-Postman-000?&style=for-the-badge&logo=Postman) | ![Git](https://img.shields.io/badge/-Git-000?&style=for-the-badge&logo=Git) | ![Figma](https://img.shields.io/badge/-Figma-000?&style=for-the-badge&logo=Figma) |
 |---|---|---|---|
 
-## ⚙ Stats
-<p><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zhiming-dev&theme=radical" alt="GitHub stats for zhiming-dev" /></p>
+## 🐍 Contribution Snake
+<p align="center">
+  <img src="https://raw.githubusercontent.com/zhiming-dev/zhiming-dev/output/github-contribution-grid-snake-dark.svg" alt="Snake animation generated from zhiming-dev's contribution graph" width="100%" />
+</p>
 
-![Snake animation](https://raw.githubusercontent.com/zhiming-dev/zhiming-dev/output/github-contribution-grid-snake-dark.svg)
+<p align="right"><sub><i>I build instead of buy 🛠️ — say hi on <a href="mailto:dev@iowt-now.com">email</a></i></sub></p>
 
