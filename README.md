@@ -1,6 +1,6 @@
 # <img src="https://media.giphy.com/media/Cmr1OMJ2FN0B2/giphy.gif" width="50"> Oh hello there~
 
-Welcome! My ![Visitor Count](https://profile-counter.glitch.me/zhiming-dev/count.svg) visitor
+Welcome! My ![Visitor Count](https://komarev.com/ghpvc/?username=zhiming-dev&style=flat-square) visitor
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -33,7 +33,7 @@ Welcome! My ![Visitor Count](https://profile-counter.glitch.me/zhiming-dev/count
 |---|---|---|---|
 
 ## ⚙ Stats
-<p><img src="https://github-readme-stats.vercel.app/api?username=zhiming-dev&theme=radical&hide_rank=true" alt="zhiming-dev" /></p>
+<p><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zhiming-dev&theme=radical" alt="GitHub stats for zhiming-dev" /></p>
 
 ![Snake animation](https://raw.githubusercontent.com/zhiming-dev/zhiming-dev/output/github-contribution-grid-snake-dark.svg)
 
