@@ -8,7 +8,7 @@
 
 <!-- stats:start -->
 <p align="center">
-  <img src="./.github/metrics/github-metrics.svg" alt="GitHub metrics for zhiming-dev: activity, followers, languages and details" width="100%" />
+  <img src="https://raw.githubusercontent.com/zhiming-dev/zhiming-dev/main/.github/metrics/github-metrics.svg" alt="GitHub metrics for zhiming-dev: activity, followers, languages and details" width="100%" />
 </p>
 <!-- stats:end -->
 
