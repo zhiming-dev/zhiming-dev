@@ -8,10 +8,8 @@
 
 <!-- stats:start -->
 <p align="center">
-  <img src="./.github/metrics/icon.svg" width="18" height="18" alt="" />&nbsp;<b>GitHub Metrics</b>&nbsp;&mdash; refreshed by GitHub Actions every 6 hours
+  <img src="./.github/metrics/github-metrics.svg" alt="GitHub metrics for zhiming-dev: activity, followers, languages and details" width="100%" />
 </p>
-
-<img src="./.github/metrics/svg/github-metrics.svg" alt="GitHub metrics for zhiming-dev: activity, followers, languages and details" width="100%" />
 <!-- stats:end -->
 
 ## Meet zhiming-dev
